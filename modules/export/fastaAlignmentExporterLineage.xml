@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <fastaAlignmentExporter>
-    <idTemplate>sequenceID</idTemplate>
+    <idTemplate>&lt;#assign missillac = ((sequence.erv_locus.missillac_id)!"")?trim&gt;&lt;#if missillac?has_content&gt;${missillac}&lt;#else&gt;${sequence.sequenceID}&lt;/#if&gt;</idTemplate>
 </fastaAlignmentExporter>

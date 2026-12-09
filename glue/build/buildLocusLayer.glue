@@ -41,8 +41,9 @@ run script glue/build/loadErvLocusLineageAssociations.js
 
 # Curator override
 create module -f modules/build/ervLocusLineageCurator.xml
-module ervLocusLineageCurator invoke-function applyOverrides \
-	tabular/curation/erv_locus_lineage_overrides.tsv
+module ervLocusLineageCurator
+  invoke-function applyOverrides tabular/curation/erv_locus_lineage_overrides.tsv
+  exit
 
 # Apply curator decisions for unresolved/mosaic set
 run script glue/build/curation/applyErvLocusCuratorDecisions.js

@@ -212,10 +212,11 @@ REF_HERV46|env	REF_HERV46	lineage	HERV-46	env	1	6478	7431		1	1	954	318	318	true	
 REF_HERV46|5LTR	REF_HERV46	lineage	HERV-46	5LTR	1	1	461		1	1	461			false			true			false	true
 REF_HERV46|3LTR	REF_HERV46	lineage	HERV-46	3LTR	1	7404	7864		1	1	461			false			true			false	true
 REF_HERV9|whole_genome	REF_HERV9	lineage	HERV-9	whole_genome	1	1	8630		1	1				false						false	false
-REF_HERV9|pol	REF_HERV9	lineage	HERV-9	pol	1	2570	6217		1	1	3648	1216	1216	true	true	true	false	false	false	true	false
-REF_HERV9|gag	REF_HERV9	lineage	HERV-9	gag	1	1982	3442		1	1	1461	487	487	true	true	true	false	false	false	true	false
-REF_HERV9|env	REF_HERV9	lineage	HERV-9	env	1	3443	7018		1	1	3576	1192	1192	true	true	true	false	false	false	true	false
-REF_HERV9|5LTR	REF_HERV9	lineage	HERV-9	5LTR	1	1	565		1	1	565			false			true			false	true
+REF_HERV9|pro	REF_HERV9	lineage	HERV-9	pro	1	2288	2908		1	1	621	207	207	true	false	false	false	false	false	true	false
+REF_HERV9|pol	REF_HERV9	lineage	HERV-9	pol	1	2288	5863		1	1	3576	1192	1192	true	true	true	false	false	false	true	false
+REF_HERV9|gag	REF_HERV9	lineage	HERV-9	gag	1	827	2287		1	1	1461	487	487	true	true	false	false	false	false	true	false
+REF_HERV9|env	REF_HERV9	lineage	HERV-9	env	1	5864	7804		1	1	1941	647	647	true	true	true	false	false	false	true	false
+REF_HERV9|5LTR	REF_HERV9	lineage	HERV-9	5LTR	1	1	825		1	1	825			false			true			false	true
 REF_HERV9|3LTR	REF_HERV9	lineage	HERV-9	3LTR	1	7805	8630		1	1	826			false			true			false	true
 REF_HERVADP|whole_genome	REF_HERVADP	lineage	HERV-ADP	whole_genome	1	1	8810		1	1				false						false	false
 REF_HERVADP|PPT	REF_HERVADP	lineage	HERV-ADP	PPT	1	8184	8199		1	1	16			false			false			false	false
@@ -548,16 +549,17 @@ REF_HERVRb|env	REF_HERVRb	lineage	HERV-Rb	env	1	6501	7523		1	1	1023	341	341	true
 REF_HERVRb|5LTR	REF_HERVRb	lineage	HERV-Rb	5LTR	1	1	660		1	1	660			false			true			false	true
 REF_HERVRb|3LTR	REF_HERVRb	lineage	HERV-Rb	3LTR	1	7679	8338		1	1	660			false			true			false	true
 REF_HERVS|whole_genome	REF_HERVS	lineage	HERV-S	whole_genome	1	1	6935		1	1				false						false	false
-REF_HERVS|pro-pol	REF_HERVS	lineage	HERV-S	pro-pol	1	1934	5479		1	1	3546	1182	1182	true	true	true	false	false	false	true	false
+REF_HERVS|TSS	REF_HERVS	lineage	HERV-S	TSS	1	335	340		1	1	6			false			false			false	false
+REF_HERVS|pro-pol	REF_HERVS	lineage	HERV-S	pro-pol	1	1934	5656		1	1	3723	1241	1241	true	true	true	false	false	false	true	false
 REF_HERVS|pro	REF_HERVS	lineage	HERV-S	pro	1	1934	2446		1	1	513	171	171	true	false	false	false	false	false	true	false
 REF_HERVS|PPT	REF_HERVS	lineage	HERV-S	PPT	1	6483	6492		1	1	10			false			false			false	false
-REF_HERVS|polyA	REF_HERVS	lineage	HERV-S	polyA	1	335	340		1	1	6			false			false			false	false
-REF_HERVS|pol	REF_HERVS	lineage	HERV-S	pol	1	2447	5479		1	1	3033	1011	1011	true	true	true	false	false	false	true	false
+REF_HERVS|pol	REF_HERVS	lineage	HERV-S	pol	1	2447	5656		1	1	3210	1070	1070	true	true	true	false	false	false	true	false
 REF_HERVS|PBS	REF_HERVS	lineage	HERV-S	PBS	1	444	461		1	1	18			false			false			false	false
+REF_HERVS|gag-pro-pol	REF_HERVS	lineage	HERV-S	gag-pro-pol	1	503	5656		1	1	5154	1718	1718	true	true	true	true	false	false	true	false
 REF_HERVS|gag	REF_HERVS	lineage	HERV-S	gag	1	503	1933		1	1	1431	477	477	true	true	true	true	false	false	true	false
-REF_HERVS|env	REF_HERVS	lineage	HERV-S	env	1	5480	6484		1	1	1005	335	335	true	true	true	false	false	false	true	false
-REF_HERVS|5LTR	REF_HERVS	lineage	HERV-S	5LTR	1	1	6935		1	1	6935			false			true			false	true
-REF_HERVS|3LTR	REF_HERVS	lineage	HERV-S	3LTR	1	1	6935		1	1	6935			false			true			false	true
+REF_HERVS|env	REF_HERVS	lineage	HERV-S	env	1	5663	6484		1	1	822	274	274	true	true	false	false	false	false	true	false
+REF_HERVS|5LTR	REF_HERVS	lineage	HERV-S	5LTR	1	1	442		1	1	442			false			false			false	true
+REF_HERVS|3LTR	REF_HERVS	lineage	HERV-S	3LTR	1	6493	6935		1	1	443			false			false			false	true
 REF_HERVS|TATA_box	REF_HERVS	lineage	HERV-S	TATA_box	1	248	253		1	1	6			false			false			false	false
 REF_HERVT|whole_genome	REF_HERVT	lineage	HERV-T	whole_genome	1	1	9826		1	1				false						false	false
 REF_HERVT|PPT	REF_HERVT	lineage	HERV-T	PPT	1	9247	9262		1	1	16			false			false			false	false

@@ -50,8 +50,8 @@ REF_HERVR	lineage	HERV-R	5U5	noncoding_feature_shorter_than_50nt
 REF_HERVR	lineage	HERV-R	3U5	noncoding_feature_shorter_than_50nt
 REF_HERVRb	lineage	HERV-Rb	PPT	noncoding_feature_shorter_than_50nt
 REF_HERVRb	lineage	HERV-Rb	PBS	noncoding_feature_shorter_than_50nt
+REF_HERVS	lineage	HERV-S	TSS	noncoding_feature_shorter_than_50nt
 REF_HERVS	lineage	HERV-S	PPT	noncoding_feature_shorter_than_50nt
-REF_HERVS	lineage	HERV-S	polyA	noncoding_feature_shorter_than_50nt
 REF_HERVS	lineage	HERV-S	PBS	noncoding_feature_shorter_than_50nt
 REF_HERVS	lineage	HERV-S	TATA_box	noncoding_feature_shorter_than_50nt
 REF_HERVT	lineage	HERV-T	PPT	noncoding_feature_shorter_than_50nt

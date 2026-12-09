@@ -21,7 +21,7 @@ project ervdb
     -f web-app/ltr_reference_seqs.fna
   
   # Export ERV lineage aliases
-  run file glue/export/lineage/exportErvLineageAliases.glue
+  run script glue/export/lineage/exportErvLineageNames.js
    
   # Export ERV LTR lineage associations
   run file glue/export/lineage/exportErvLtrLineageAssociations.glue

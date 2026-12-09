@@ -20,7 +20,7 @@ REF_HERV24	lineage	HERV-24	5LTR	490	490	490	5ltr_preferred
 REF_HERV30	lineage	HERV-30	3LTR	693	395	693	3ltr_at_least_10nt_longer
 REF_HERV4	lineage	HERV-4	5LTR	634	634	634	5ltr_preferred
 REF_HERV46	lineage	HERV-46	5LTR	461	461	461	5ltr_preferred
-REF_HERV9	lineage	HERV-9	3LTR	826	565	826	3ltr_at_least_10nt_longer
+REF_HERV9	lineage	HERV-9	5LTR	825	825	826	5ltr_preferred
 REF_HERVADP	lineage	HERV-ADP	5LTR	610	610	610	5ltr_preferred
 REF_HERVE	lineage	HERV-E	5LTR	495	495	449	5ltr_preferred
 REF_HERVFa	lineage	HERV-Fa	5LTR	470	470	470	5ltr_preferred
@@ -46,7 +46,7 @@ REF_HERVLb	lineage	HERV-Lb	5LTR	690	690	690	5ltr_preferred
 REF_HERVP	lineage	HERV-P	5LTR	611	611	611	5ltr_preferred
 REF_HERVR	lineage	HERV-R	5LTR	593	593	592	5ltr_preferred
 REF_HERVRb	lineage	HERV-Rb	5LTR	660	660	660	5ltr_preferred
-REF_HERVS	lineage	HERV-S	5LTR	6935	6935	6935	5ltr_preferred
+REF_HERVS	lineage	HERV-S	5LTR	442	442	443	5ltr_preferred
 REF_HERVT	lineage	HERV-T	5LTR	564	564	564	5ltr_preferred
 REF_HERVU3	lineage	HERV-U3	5LTR	511	511	513	5ltr_preferred
 REF_HERVW	lineage	HERV-W	5LTR	771	771	771	5ltr_preferred

@@ -8,7 +8,7 @@ schema-project ervdb
   # Permanent locus provenance tables
   run file schema/ervdbProvenanceTables.glue
  
-  # Temporary/staging candidate table
+  # Temporary/staging candidate tables
   run file schema/ervdbStagingTables.glue
  
   # Legacy locus cross-referencing tables
@@ -19,7 +19,5 @@ schema-project ervdb
 # Build ERVdb-HomoSapiens extension to ERVdb project  
 project ervdb
  
-  run file glue/build/buildLocusLayer.glue
-  #run file glue/build/buildLocusLayerTest.glue
-  
+  run file glue/build/buildLocusLayer.glue  
   exit
