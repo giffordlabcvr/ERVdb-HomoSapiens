@@ -1,4 +1,4 @@
-# ERV-1.Iota.2 (HERV-ADP)
+# ERV-1.Iota.M.2 (HERV-ADP)
 
 **ERV-1.Iota.2 (HERV-ADP)** is a clade I endogenous retrovirus lineage belonging to the ancient **Iota** group. The lineage was first identified following the discovery of a retroviral *pol*-like sequence interrupted by the human **ADPRTP1**(*ADP-ribosyltransferase pseudogene 1*) locus on chromosome 13, from which the name **HERV-ADP** was derived (PMID: 7904581).
 
