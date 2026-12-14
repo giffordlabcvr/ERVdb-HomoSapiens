@@ -1,4 +1,4 @@
-### ERV-2.Beta.Ka.6-2 (ERVK3-2)
+# ERV-2.Beta.Ka.6-2 (ERVK3-2)
 
 **ERV-2.Beta.Ka.6-2**, also known as **ERVK3-2** (HGNC:39040) and **HML6-c14**, is a **HERV-K(HML-6)** provirus at **14q24.2**. The published proviral interval spans approximately **4.56 kb**, with two LTR3A long terminal repeats flanking a shortened internal region. Pisano et al. (2019) classified it as HML-6 subtype **1a**.
 
