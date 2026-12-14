@@ -1,4 +1,4 @@
-# ERV-2.Beta.K.HML.2-101 (ERVK-24)
+# ERV-2.Beta.K.2-101 (ERVK-24)
 
 **ERV-2.Beta.K.HML.2-101** is a human-specific HERV-K (HML-2) proviral locus located upstream of the **PRODH** (*proline dehydrogenase*) gene on chromosome 22q11.21. Also known as **ERVK-24**, **HERV-K101**, and **c22_A**, this insertion has been shown to function as a tissue-specific enhancer that contributes to the regulation of **PRODH** expression.
 
