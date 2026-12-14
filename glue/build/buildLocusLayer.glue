@@ -39,8 +39,6 @@ run script glue/build/loadErvLoci.js
 # Create initial locus-to-ERV-lineage associations from source data.
 run script glue/build/loadErvLocusLineageAssociations.js
 
-die 
-
 # Curator override
 create module -f modules/build/ervLocusLineageCurator.xml
 module ervLocusLineageCurator
