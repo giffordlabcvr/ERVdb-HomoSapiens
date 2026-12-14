@@ -22,16 +22,18 @@ ERV-1.Eta.R	human endogenous retrovirus R	legacy_full_name	ervdb
 ERV-1.Eta.R	HERV-R	legacy_name	ervdb
 ERV-1.Gamma.BR.1	Baboon endogenous virus	legacy_full_name	ervdb
 ERV-1.Gamma.BR.1	BAEV	legacy_name	ervdb
+ERV-1.Gamma.BR.114	CCC virus	alias	other
+ERV-1.Gamma.BR.114	Crandell virus	alias	other
 ERV-1.Gamma.BR.114	RD114 retrovirus	legacy_full_name	ervdb
 ERV-1.Gamma.BR.114	RD114	legacy_name	ervdb
 ERV-1.Gamma.BR.2	chimpanzee endogenous retrovirus 2	legacy_full_name	ervdb
 ERV-1.Gamma.BR.2	CERV-2	legacy_name	ervdb
+ERV-1.Gamma.KG.1	murine retrovirus using tRNAGln	legacy_full_name	ervdb
+ERV-1.Gamma.KG.1	GLN	legacy_name	ervdb
 ERV-1.Gamma.KG.3	porcine endogenous retrovirus C-C105	legacy_full_name	ervdb
 ERV-1.Gamma.KG.3	PERV-C	legacy_name	ervdb
 ERV-1.Gamma.KG.4	killer whale endogenous gammaretrovirus	legacy_full_name	ervdb
 ERV-1.Gamma.KG.4	KwERV	legacy_name	ervdb
-ERV-1.Gamma.KG.GLN	murine retrovirus using tRNAGln	legacy_full_name	ervdb
-ERV-1.Gamma.KG.GLN	GLN	legacy_name	ervdb
 ERV-1.Gamma.Mega.1	ptERV	alias	other
 ERV-1.Gamma.Mega.1	Pan troglodytes endogenous retrovirus 1	legacy_full_name	ervdb
 ERV-1.Gamma.Mega.1	CERV-1	legacy_name	ervdb
@@ -145,11 +147,14 @@ ERV-1.Zeta.W9P.W.SG1	human endogenous retrovirus W SG1	legacy_full_name	ervdb
 ERV-1.Zeta.W9P.W.SG1	HERV-W-SG1	legacy_name	ervdb
 ERV-1.Zeta.W9P.W.SG2	human endogenous retrovirus W SG2	legacy_full_name	ervdb
 ERV-1.Zeta.W9P.W.SG2	HERV-W-SG2	legacy_name	ervdb
-ERV-2.Alpha.TGF.1	Taeniopygia guttata endogenous retrovirus F	legacy_full_name	ervdb
-ERV-2.Alpha.TGF.1	TgERV-F	legacy_name	ervdb
-ERV-2.Beta.A.IAP	IAP	alias	other
-ERV-2.Beta.A.IAP	intracisternal A-type particle	legacy_full_name	ervdb
-ERV-2.Beta.A.IAP	IAPE	legacy_name	ervdb
+ERV-2.Alpha.F.1	Taeniopygia guttata endogenous retrovirus F	legacy_full_name	ervdb
+ERV-2.Alpha.F.1	TgERV-F	legacy_name	ervdb
+ERV-2.Beta.A.1	IAP	alias	other
+ERV-2.Beta.A.1	intracisternal A-type particle	legacy_full_name	ervdb
+ERV-2.Beta.A.1	IAPE	legacy_name	ervdb
+ERV-2.Beta.A.8	HRV-5	alias	other
+ERV-2.Beta.A.8	Oryctolagus cuniculus clone A rabbit endogenous retrovirus H	legacy_full_name	ervdb
+ERV-2.Beta.A.8	RERV-H	legacy_name	ervdb
 ERV-2.Beta.Archaeo.5	HERVK22	alias	repbase
 ERV-2.Beta.Archaeo.5	hml5	alias	retrotector
 ERV-2.Beta.Archaeo.5	human endogenous retrovirus K HML5	legacy_full_name	ervdb
@@ -162,39 +167,29 @@ ERV-2.Beta.Archaeo.6.1a	endogenous retrovirus K HML6 type 1a	legacy_full_name	er
 ERV-2.Beta.Archaeo.6.1a	HERV-K-HML6	legacy_name	ervdb
 ERV-2.Beta.Archaeo.6.1b	endogenous retrovirus K HML6 type 1b	legacy_full_name	ervdb
 ERV-2.Beta.Archaeo.6.1b	HERV-K-HML6	legacy_name	ervdb
+ERV-2.Beta.Archaeo.9	HERV-K(HML-9)	alias	other
 ERV-2.Beta.Archaeo.9	endogenous retrovirus Hako	legacy_full_name	ervdb
 ERV-2.Beta.Archaeo.9	HERV-hako	legacy_name	ervdb
-ERV-2.Beta.K.HML.1	HERVK14	alias	repbase
-ERV-2.Beta.K.HML.1	human endogenous retrovirus K HML1	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.1	HERV-K-HML1	legacy_name	ervdb
-ERV-2.Beta.K.HML.10	HERVKC4	alias	repbase
-ERV-2.Beta.K.HML.10	human endogenous retrovirus K HML10	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.10	HERV-K-HML10	legacy_name	ervdb
-ERV-2.Beta.K.HML.2	HERVK	alias	repbase
-ERV-2.Beta.K.HML.2	human endogenous retrovirus K HML2	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.2	HERV-K-HML2	legacy_name	ervdb
-ERV-2.Beta.K.HML.3	HERVK9	alias	repbase
-ERV-2.Beta.K.HML.3	human endogenous retrovirus K HML3	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.3	HERV-K-HML3	legacy_name	ervdb
-ERV-2.Beta.K.HML.4	HERVK13	alias	repbase
-ERV-2.Beta.K.HML.4	human endogenous retrovirus K HML4	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.4	HERV-K-HML4	legacy_name	ervdb
-ERV-2.Beta.K.HML.7	HERVK11D	alias	repbase
-ERV-2.Beta.K.HML.7	human endogenous retrovirus K HML7	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.7	HERV-K-HML7	legacy_name	ervdb
-ERV-2.Beta.K.HML.8	HERVK11	alias	repbase
-ERV-2.Beta.K.HML.8	human endogenous retrovirus K HML8	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.8	HERV-K-HML8	legacy_name	ervdb
-ERV-2.Beta.K.HML.9	HERVK14C	alias	repbase
-ERV-2.Beta.K.HML.9	human endogenous retrovirus K HML9	legacy_full_name	ervdb
-ERV-2.Beta.K.HML.9	HERV-K-HML9	legacy_name	ervdb
-ERV-2.Beta.K.Mys.TR	Reithrodontomys fulvescens endogenous virus mysTR	legacy_full_name	ervdb
-ERV-2.Beta.K.Mys.TR	mysTR	legacy_name	ervdb
-ERV-2.Beta.Lago.H	HRV-5	alias	other
-ERV-2.Beta.Lago.H	Oryctolagus cuniculus clone A rabbit endogenous retrovirus H	legacy_full_name	ervdb
-ERV-2.Beta.Lago.H	RERV-H	legacy_name	ervdb
-ERV-2.Beta.Reptile.Py1	Python molurus endogenous retrovirus	legacy_full_name	ervdb
-ERV-2.Beta.Reptile.Py1	PyERV	legacy_name	ervdb
+ERV-2.Beta.K1.1	human endogenous retrovirus K HML1	legacy_full_name	ervdb
+ERV-2.Beta.K1.1	HERV-K-HML1	legacy_name	ervdb
+ERV-2.Beta.K1.10	human endogenous retrovirus K HML10	legacy_full_name	ervdb
+ERV-2.Beta.K1.10	HERV-K-HML10	legacy_name	ervdb
+ERV-2.Beta.K1.2	human endogenous retrovirus K HML2	legacy_full_name	ervdb
+ERV-2.Beta.K1.2	HERV-K-HML2	legacy_name	ervdb
+ERV-2.Beta.K1.3	human endogenous retrovirus K HML3	legacy_full_name	ervdb
+ERV-2.Beta.K1.3	HERV-K-HML3	legacy_name	ervdb
+ERV-2.Beta.K1.4	human endogenous retrovirus K HML4	legacy_full_name	ervdb
+ERV-2.Beta.K1.4	HERV-K-HML4	legacy_name	ervdb
+ERV-2.Beta.K1.7	human endogenous retrovirus K HML7	legacy_full_name	ervdb
+ERV-2.Beta.K1.7	HERV-K-HML7	legacy_name	ervdb
+ERV-2.Beta.K1.8	human endogenous retrovirus K HML8	legacy_full_name	ervdb
+ERV-2.Beta.K1.8	HERV-K-HML8	legacy_name	ervdb
+ERV-2.Beta.K1.9	human endogenous retrovirus K HML9	legacy_full_name	ervdb
+ERV-2.Beta.K1.9	HERV-K-HML9	legacy_name	ervdb
+ERV-2.Beta.K2.1	Reithrodontomys fulvescens endogenous virus mysTR	legacy_full_name	ervdb
+ERV-2.Beta.K2.1	mysTR	legacy_name	ervdb
+ERV-2.Beta.Reptile.1	Python molurus endogenous retrovirus	legacy_full_name	ervdb
+ERV-2.Beta.Reptile.1	PyERV	legacy_name	ervdb
 ERV-2.Delta.CetArt.6	river dolphin endogenous deltaretrovirus	legacy_full_name	ervdb
 ERV-2.Delta.CetArt.6	Delta.6-PlaMin	legacy_name	ervdb
 ERV-2.Delta.Chiropt.1	Miniopterus endogenous deltaretrovirus	legacy_full_name	ervdb
@@ -203,21 +198,21 @@ ERV-2.Delta.Chiropt.3	Murina endogenous deltaretrovirus	legacy_full_name	ervdb
 ERV-2.Delta.Chiropt.3	Delta.3-MurAur	legacy_name	ervdb
 ERV-2.Delta.Chiropt.9	Molossus endogenous deltaretrovirus	legacy_full_name	ervdb
 ERV-2.Delta.Chiropt.9	Delta.9-MolMol	legacy_name	ervdb
-ERV-2.Lenti.Archaeo.Dermoptera	GvaELV	alias	other
-ERV-2.Lenti.Archaeo.Dermoptera	dermopteran endogenous lentivirus	legacy_full_name	ervdb
-ERV-2.Lenti.Archaeo.Dermoptera	DELV	legacy_name	ervdb
-ERV-2.Lenti.Archaeo.Pedetes	springhare endogenous lentivirus	legacy_full_name	ervdb
-ERV-2.Lenti.Archaeo.Pedetes	SpELV	legacy_name	ervdb
-ERV-2.Lenti.Neo.Leporid	rabbit endogenous lentivirus type K	legacy_full_name	ervdb
-ERV-2.Lenti.Neo.Leporid	RELIK	legacy_name	ervdb
-ERV-2.Lenti.Neo.Mustelid	ELVmpf	alias	other
-ERV-2.Lenti.Neo.Mustelid	mustelid endogenous lentivirus	legacy_full_name	ervdb
-ERV-2.Lenti.Neo.Mustelid	MELVmpf	legacy_name	ervdb
-ERV-2.Lenti.Neo.Prosimian1	PSIV1	alias	other
-ERV-2.Lenti.Neo.Prosimian1	prosimian immunodeficieny virus (grey mouse lemur)	legacy_full_name	ervdb
-ERV-2.Lenti.Neo.Prosimian1	pSIVgml	legacy_name	ervdb
-ERV-2.Lenti.Neo.Prosimian2	prosimian immunodeficieny virus 2	legacy_full_name	ervdb
-ERV-2.Lenti.Neo.Prosimian2	PSIV2	legacy_name	ervdb
+ERV-2.Lenti.Archaeo.1	GvaELV	alias	other
+ERV-2.Lenti.Archaeo.1	dermopteran endogenous lentivirus	legacy_full_name	ervdb
+ERV-2.Lenti.Archaeo.1	DELV	legacy_name	ervdb
+ERV-2.Lenti.Archaeo.2	springhare endogenous lentivirus	legacy_full_name	ervdb
+ERV-2.Lenti.Archaeo.2	SpELV	legacy_name	ervdb
+ERV-2.Lenti.Neo.1	rabbit endogenous lentivirus type K	legacy_full_name	ervdb
+ERV-2.Lenti.Neo.1	RELIK	legacy_name	ervdb
+ERV-2.Lenti.Neo.2	PSIV1	alias	other
+ERV-2.Lenti.Neo.2	prosimian immunodeficieny virus (grey mouse lemur)	legacy_full_name	ervdb
+ERV-2.Lenti.Neo.2	pSIVgml	legacy_name	ervdb
+ERV-2.Lenti.Neo.3	prosimian immunodeficieny virus 2	legacy_full_name	ervdb
+ERV-2.Lenti.Neo.3	PSIV2	legacy_name	ervdb
+ERV-2.Lenti.Neo.4	ELVmpf	alias	other
+ERV-2.Lenti.Neo.4	mustelid endogenous lentivirus	legacy_full_name	ervdb
+ERV-2.Lenti.Neo.4	MELVmpf	legacy_name	ervdb
 ERV-3.Lambda.L.1	human endogenous retrovirus L	legacy_full_name	ervdb
 ERV-3.Lambda.L.1	HERV-L	legacy_name	ervdb
 ERV-3.Lambda.L.1.b4	ERVL-B4	alias	repbase
@@ -235,17 +230,17 @@ ERV-3.Sigma.2	EqERV-S	legacy_name	ervdb
 ERV-3.Sigma.S	HERV18	alias	repbase
 ERV-3.Sigma.S	human endogenous retrovirus S	legacy_full_name	ervdb
 ERV-3.Sigma.S	HERV-S	legacy_name	ervdb
-ERV-3.Spuma.Amph.Ameb	axolotl endogenous foamy virus	legacy_full_name	ervdb
-ERV-3.Spuma.Amph.Ameb	Spuma-Ame.b	legacy_name	ervdb
-ERV-3.Spuma.Amph.Rbi	caecilian endogenous foamy virus	legacy_full_name	ervdb
-ERV-3.Spuma.Amph.Rbi	Spuma-Rbi	legacy_name	ervdb
+ERV-3.Spuma.Amph.1	caecilian endogenous foamy virus	legacy_full_name	ervdb
+ERV-3.Spuma.Amph.1	Spuma-Rbi	legacy_name	ervdb
+ERV-3.Spuma.Amph.2	axolotl endogenous foamy virus	legacy_full_name	ervdb
+ERV-3.Spuma.Amph.2	Spuma-Ame.b	legacy_name	ervdb
 ERV-3.Spuma.Coelocanth	coelocanth endogenous foamy virus	legacy_full_name	ervdb
 ERV-3.Spuma.Coelocanth	CoeEFV	legacy_name	ervdb
-ERV-3.Spuma.Mammal.Chrysochloris	CaEFV	alias	other
-ERV-3.Spuma.Mammal.Chrysochloris	Chrysochloris endogenous foamy virus	legacy_full_name	ervdb
-ERV-3.Spuma.Mammal.Chrysochloris	ChrEFV	legacy_name	ervdb
-ERV-3.Spuma.Mammal.Pilosa	sloth endogenous foamy virus	legacy_full_name	ervdb
-ERV-3.Spuma.Mammal.Pilosa	SloEFV	legacy_name	ervdb
+ERV-3.Spuma.Mammal.1	sloth endogenous foamy virus	legacy_full_name	ervdb
+ERV-3.Spuma.Mammal.1	SloEFV	legacy_name	ervdb
+ERV-3.Spuma.Mammal.2	CaEFV	alias	other
+ERV-3.Spuma.Mammal.2	Chrysochloris endogenous foamy virus	legacy_full_name	ervdb
+ERV-3.Spuma.Mammal.2	ChrEFV	legacy_name	ervdb
 ERV-3.Spuma.Sphenodon	SpuEFV	alias	other
 ERV-3.Spuma.Sphenodon	tuatara endogenous foamy virus	legacy_full_name	ervdb
 ERV-3.Spuma.Sphenodon	Spuma-Spu	legacy_name	ervdb

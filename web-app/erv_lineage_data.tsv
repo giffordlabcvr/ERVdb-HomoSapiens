@@ -7,9 +7,9 @@ ERV-1.Eta.R	HERV-R	human endogenous retrovirus R	lineage	ervdb_phylogeny	accepte
 ERV-1.Gamma.BR.1	BAEV	Baboon endogenous virus	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	BR
 ERV-1.Gamma.BR.114	RD114	RD114 retrovirus	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	BR
 ERV-1.Gamma.BR.2	CERV-2	chimpanzee endogenous retrovirus 2	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	BR
+ERV-1.Gamma.KG.1	GLN	murine retrovirus using tRNAGln	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	KG
 ERV-1.Gamma.KG.3	PERV-C	porcine endogenous retrovirus C-C105	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	KG
 ERV-1.Gamma.KG.4	KwERV	killer whale endogenous gammaretrovirus	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	KG
-ERV-1.Gamma.KG.GLN	GLN	murine retrovirus using tRNAGln	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	KG
 ERV-1.Gamma.Mega.1	CERV-1	Pan troglodytes endogenous retrovirus 1	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	Mega
 ERV-1.Gamma.Mega.2	CfERV	Canis familiaris endogenous gammaretrovirus	lineage	ervdb_phylogeny	accepted	-	false	I	Gamma_Eta	Gammaretrovirus	Mega
 ERV-1.Gamma.TR.T	HERV-T	human endogenous retrovirus T	lineage	ervdb_phylogeny	accepted	-	true	I	Gamma_Eta	Gammaretrovirus	TR
@@ -47,34 +47,34 @@ ERV-1.Zeta.W9P.P.2	HUERS-P2	HUERS-P2	sublineage	published_sequence_group	exclude
 ERV-1.Zeta.W9P.W	HERV-W	human endogenous retrovirus W	lineage	ervdb_phylogeny	accepted	-	true	I	-	Zeta	W9P
 ERV-1.Zeta.W9P.W.SG1	HERV-W-SG1	human endogenous retrovirus W SG1	sublineage	published_phylogeny	excluded	ERV-1.Zeta.W9P.W	true	I	-	Zeta	W9P
 ERV-1.Zeta.W9P.W.SG2	HERV-W-SG2	human endogenous retrovirus W SG2	sublineage	published_phylogeny	excluded	ERV-1.Zeta.W9P.W	true	I	-	Zeta	W9P
-ERV-2.Alpha.TGF.1	TgERV-F	Taeniopygia guttata endogenous retrovirus F	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Alpharetrovirus	-
-ERV-2.Beta.A.IAP	IAPE	intracisternal A-type particle	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	A
+ERV-2.Alpha.F.1	TgERV-F	Taeniopygia guttata endogenous retrovirus F	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Alpharetrovirus	-
+ERV-2.Beta.A.1	IAPE	intracisternal A-type particle	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	A
+ERV-2.Beta.A.8	RERV-H	Oryctolagus cuniculus clone A rabbit endogenous retrovirus H	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	A
 ERV-2.Beta.Archaeo.5	HERV-K-HML5	human endogenous retrovirus K HML5	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	Archaeo
 ERV-2.Beta.Archaeo.6	HERV-K-HML6	human endogenous retrovirus K HML6	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	Archaeo
 ERV-2.Beta.Archaeo.6.1a	HERV-K-HML6	endogenous retrovirus K HML6 type 1a	sublineage	published_phylogeny	excluded	ERV-2.Beta.Archeo.6	true	II	Alpha-Beta	Betaretrovirus	Archaeo
 ERV-2.Beta.Archaeo.6.1b	HERV-K-HML6	endogenous retrovirus K HML6 type 1b	sublineage	published_phylogeny	excluded	ERV-2.Beta.Archeo.6	true	II	Alpha-Beta	Betaretrovirus	Archaeo
 ERV-2.Beta.Archaeo.9	HERV-hako	endogenous retrovirus Hako	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	Archaeo
-ERV-2.Beta.K.HML.1	HERV-K-HML1	human endogenous retrovirus K HML1	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.10	HERV-K-HML10	human endogenous retrovirus K HML10	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.2	HERV-K-HML2	human endogenous retrovirus K HML2	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.3	HERV-K-HML3	human endogenous retrovirus K HML3	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.4	HERV-K-HML4	human endogenous retrovirus K HML4	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.7	HERV-K-HML7	human endogenous retrovirus K HML7	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.8	HERV-K-HML8	human endogenous retrovirus K HML8	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.HML.9	HERV-K-HML9	human endogenous retrovirus K HML9	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.K.Mys.TR	mysTR	Reithrodontomys fulvescens endogenous virus mysTR	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	K
-ERV-2.Beta.Lago.H	RERV-H	Oryctolagus cuniculus clone A rabbit endogenous retrovirus H	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	Lago
-ERV-2.Beta.Reptile.Py1	PyERV	Python molurus endogenous retrovirus	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	Reptile
+ERV-2.Beta.K1.1	HERV-K-HML1	human endogenous retrovirus K HML1	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.10	HERV-K-HML10	human endogenous retrovirus K HML10	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.2	HERV-K-HML2	human endogenous retrovirus K HML2	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.3	HERV-K-HML3	human endogenous retrovirus K HML3	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.4	HERV-K-HML4	human endogenous retrovirus K HML4	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.7	HERV-K-HML7	human endogenous retrovirus K HML7	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.8	HERV-K-HML8	human endogenous retrovirus K HML8	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K1.9	HERV-K-HML9	human endogenous retrovirus K HML9	lineage	ervdb_phylogeny	accepted	-	true	II	Alpha_Beta	Betaretrovirus	K1
+ERV-2.Beta.K2.1	mysTR	Reithrodontomys fulvescens endogenous virus mysTR	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	K2
+ERV-2.Beta.Reptile.1	PyERV	Python molurus endogenous retrovirus	lineage	ervdb_phylogeny	accepted	-	false	II	Alpha_Beta	Betaretrovirus	Reptile
 ERV-2.Delta.CetArt.6	Delta.6-PlaMin	river dolphin endogenous deltaretrovirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Deltaretrovirus	CetArt
 ERV-2.Delta.Chiropt.1	MinERVa	Miniopterus endogenous deltaretrovirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Deltaretrovirus	Chiropt
 ERV-2.Delta.Chiropt.3	Delta.3-MurAur	Murina endogenous deltaretrovirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Deltaretrovirus	Chiropt
 ERV-2.Delta.Chiropt.9	Delta.9-MolMol	Molossus endogenous deltaretrovirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Deltaretrovirus	Chiropt
-ERV-2.Lenti.Archaeo.Dermoptera	DELV	dermopteran endogenous lentivirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Archaeo
-ERV-2.Lenti.Archaeo.Pedetes	SpELV	springhare endogenous lentivirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Archaeo
-ERV-2.Lenti.Neo.Leporid	RELIK	rabbit endogenous lentivirus type K	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
-ERV-2.Lenti.Neo.Mustelid	MELVmpf	mustelid endogenous lentivirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
-ERV-2.Lenti.Neo.Prosimian1	pSIVgml	prosimian immunodeficieny virus (grey mouse lemur)	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
-ERV-2.Lenti.Neo.Prosimian2	PSIV2	prosimian immunodeficieny virus 2	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
+ERV-2.Lenti.Archaeo.1	DELV	dermopteran endogenous lentivirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Archaeo
+ERV-2.Lenti.Archaeo.2	SpELV	springhare endogenous lentivirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Archaeo
+ERV-2.Lenti.Neo.1	RELIK	rabbit endogenous lentivirus type K	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
+ERV-2.Lenti.Neo.2	pSIVgml	prosimian immunodeficieny virus (grey mouse lemur)	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
+ERV-2.Lenti.Neo.3	PSIV2	prosimian immunodeficieny virus 2	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
+ERV-2.Lenti.Neo.4	MELVmpf	mustelid endogenous lentivirus	lineage	ervdb_phylogeny	accepted	-	false	II	-	Lentivirus	Neo
 ERV-3.Lambda.L.1	HERV-L	human endogenous retrovirus L	lineage	ervdb_phylogeny	accepted	-	true	III	Sigma_Lambda	Lambda	L
 ERV-3.Lambda.L.1.b4	ERV-Lb4	endogenous retrovirus Lb4	sublineage	repeat_family	excluded	ERV-3.Lambda	true	III	Sigma-Lambda	Lambda	L
 ERV-3.Lambda.L.2	MuERV-L	Mus musculus endogenous retroviral sequence MuERV-L	lineage	ervdb_phylogeny	accepted	-	false	III	Sigma_Lambda	Lambda	L
@@ -82,11 +82,11 @@ ERV-3.Lambda.U3.1	HERV-U3	human endogenous retrovirus U3	lineage	ervdb_phylogeny
 ERV-3.Lambda.U3.2	EqERV-U3	equine endogenous lambdaretrovirus U3	lineage	ervdb_phylogeny	accepted	-	false	III	Sigma_Lambda	Lambda	U3
 ERV-3.Sigma.2	EqERV-S	equine endogenous retrovirus S	lineage	ervdb_phylogeny	accepted	-	false	III	Sigma_Lambda	Sigma	-
 ERV-3.Sigma.S	HERV-S	human endogenous retrovirus S	lineage	ervdb_phylogeny	accepted	-	true	III	Sigma_Lambda	Sigma	-
-ERV-3.Spuma.Amph.Ameb	Spuma-Ame.b	axolotl endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Amph
-ERV-3.Spuma.Amph.Rbi	Spuma-Rbi	caecilian endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Amph
+ERV-3.Spuma.Amph.1	Spuma-Rbi	caecilian endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Amph
+ERV-3.Spuma.Amph.2	Spuma-Ame.b	axolotl endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Amph
 ERV-3.Spuma.Coelocanth	CoeEFV	coelocanth endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Coelocanth
-ERV-3.Spuma.Mammal.Chrysochloris	ChrEFV	Chrysochloris endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Mammal
-ERV-3.Spuma.Mammal.Pilosa	SloEFV	sloth endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Mammal
+ERV-3.Spuma.Mammal.1	SloEFV	sloth endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Mammal
+ERV-3.Spuma.Mammal.2	ChrEFV	Chrysochloris endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Mammal
 ERV-3.Spuma.Sphenodon	Spuma-Spu	tuatara endogenous foamy virus	lineage	ervdb_phylogeny	accepted	-	false	III	-	Spumavirus	Sphenodon
 ERVR-1.Theta.24.101	MER-101	medium reiteration frequency repeat 101	erv_derived_repeat	repeat_family	accepted	ERV-1.Theta.24	true	I	-	Theta	-
 ERVR-1.Theta.24.110	MER-110	medium reiteration frequency repeat 110	erv_derived_repeat	repeat_family	accepted	ERV-1.Theta.24	-	-	-	Theta	-
