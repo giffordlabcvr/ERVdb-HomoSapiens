@@ -29,7 +29,7 @@
  * directory when rebuilding after renaming lineages or removing trees.
  * Requires GLUE's Nashorn Java interoperability, as used by existing exports.
  */
-var PROJECT_ROOT = "/workspace/ERVdb-HomoSapiens";
+var PROJECT_ROOT = ".";
 var OUTPUT_DIR = "web-app/trees";
 var DRY_RUN = false;
 var OVERWRITE = false;

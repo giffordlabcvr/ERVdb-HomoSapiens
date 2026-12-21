@@ -1,0 +1,1 @@
+source=filtered_2026_10 alignments=76 memberships=10613 scope=AL_LINEAGE_*

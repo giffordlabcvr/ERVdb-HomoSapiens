@@ -3,17 +3,17 @@ LTRCLOCK_ERV-1.Rho.Rb.1	ERV-1.Rho.Rb.1	erv_lineage	paired_ltr_clock	minimum_age	
 LTRCLOCK_ERV-1.Zeta.HF.Fa.1	ERV-1.Zeta.HF.Fa.1	erv_lineage	paired_ltr_clock	minimum_age	35	35	56	10729147		medium	Z94277	13	14	percent	Paired-LTR molecular clock minimum age calibration for ERV-1.Zeta.HF.Fa.1 (HERV-Fa), based on reported locus Z94277
 LTRCLOCK_ERV-1.Zeta.HF.H.1	ERV-1.Zeta.HF.H.1	erv_lineage	paired_ltr_clock	minimum_age	19	19	30	10729147		medium	AC002416	7	7	percent	Paired-LTR molecular clock minimum age calibration for ERV-1.Zeta.HF.H.1 (HERV-H), based on reported locus AC002416
 LTRCLOCK_ERV-1.Zeta.HF.Xa.1	ERV-1.Zeta.HF.Xa.1	erv_lineage	paired_ltr_clock	minimum_age	33	33	53	10729147		medium	AC004536		13	percent	Paired-LTR molecular clock minimum age calibration for ERV-1.Zeta.HF.Xa.1 (HERV-XA), based on reported locus AC004536
+LTRCLOCK_ERV-1.Zeta.W9P.2	ERV-1.Zeta.W9P.2	erv_lineage	paired_ltr_clock	minimum_age	53	53	87	10729147		medium	AC004022		22	percent	Paired-LTR molecular clock minimum age calibration for ERV-1.Zeta.W9P.2 (HERV-P), based on reported locus AC004022
 LTRCLOCK_ERV-1.Zeta.W9P.9	ERV-1.Zeta.W9P.9	erv_lineage	paired_ltr_clock	minimum_age	30	30	48	10729147		medium	AC005741		12	percent	Paired-LTR molecular clock minimum age calibration for ERV-1.Zeta.W9P.9 (HERV-9), based on reported locus AC005741
-LTRCLOCK_ERV-1.Zeta.W9P.P	ERV-1.Zeta.W9P.P	erv_lineage	paired_ltr_clock	minimum_age	53	53	87	10729147		medium	AC004022		22	percent	Paired-LTR molecular clock minimum age calibration for ERV-1.Zeta.W9P.P (HERV-P), based on reported locus AC004022
-LTRCLOCK_ERV-2.Beta.Archaeo.5	ERV-2.Beta.Archaeo.5	erv_lineage	paired_ltr_clock	minimum_age	24	24	38	10729147		medium	AC000378	9	10	percent	Paired-LTR molecular clock minimum age calibration for ERV-2.Beta.Archaeo.5 (HERV-K-HML5), based on reported locus AC000378
-LTRCLOCK_ERV-3.Sigma.S	ERV-3.Sigma.S	erv_lineage	paired_ltr_clock	minimum_age	32	32	52	10729147		medium	AC004385	12	13	percent	Paired-LTR molecular clock minimum age calibration for ERV-3.Sigma.S (HERV-S), based on reported locus AC004385
-ORTHO_ERV-1.Eta.E	ERV-1.Eta.E	erv_lineage	orthology	minimum_age	28	26	30	25785516		high					Orthology-based minimum age calibration for ERV-1.Eta.E (HERV-E)
-ORTHO_ERV-1.Eta.R	ERV-1.Eta.R	erv_lineage	orthology	minimum_age	28	26	30	29379485		high					Orthology-based minimum age calibration for ERV-1.Eta.R (HERV-R)
-ORTHO_ERV-1.Gamma.TR.T	ERV-1.Gamma.TR.T	erv_lineage	orthology	minimum_age	15	14	16	28397686		high					Orthology-based minimum age calibration for ERV-1.Gamma.TR.T (HERV-T)
+LTRCLOCK_ERV-2.Beta.Ka.5	ERV-2.Beta.Ka.5	erv_lineage	paired_ltr_clock	minimum_age	24	24	38	10729147		medium	AC000378	9	10	percent	Paired-LTR molecular clock minimum age calibration for ERV-2.Beta.Ka.5 (HERV-K-HML5), based on reported locus AC000378
+LTRCLOCK_ERV-3.Sigma.1	ERV-3.Sigma.1	erv_lineage	paired_ltr_clock	minimum_age	32	32	52	10729147		medium	AC004385	12	13	percent	Paired-LTR molecular clock minimum age calibration for ERV-3.Sigma.1 (HERV-S), based on reported locus AC004385
+ORTHO_ERV-1.Eta.1	ERV-1.Eta.1	erv_lineage	orthology	minimum_age	28	26	30	25785516		high					Orthology-based minimum age calibration for ERV-1.Eta.1 (HERV-E)
+ORTHO_ERV-1.Eta.2	ERV-1.Eta.2	erv_lineage	orthology	minimum_age	28	26	30	29379485		high					Orthology-based minimum age calibration for ERV-1.Eta.2 (HERV-R)
+ORTHO_ERV-1.Gamma.TR.1	ERV-1.Gamma.TR.1	erv_lineage	orthology	minimum_age	15	14	16	28397686		high					Orthology-based minimum age calibration for ERV-1.Gamma.TR.1 (HERV-T)
 ORTHO_ERV-1.Valera.34	ERV-1.Valera.34	erv_lineage	orthology	minimum_age	94	91	97	28739914		high					Orthology-based minimum age calibration for ERV-1.Valera.34 (MER-34)
 ORTHO_ERV-1.Zeta.FRD.1	ERV-1.Zeta.FRD.1	erv_lineage	orthology	minimum_age	42	40	44	14557543		high					Orthology-based minimum age calibration for ERV-1.Zeta.FRD.1 (HERV-FRD)
 ORTHO_ERV-1.Zeta.HF.Fb.1	ERV-1.Zeta.HF.Fb.1	erv_lineage	orthology	minimum_age	28	26	30	36302021		high					Orthology-based minimum age calibration for ERV-1.Zeta.HF.Fb.1 (HERV-Fb)
 ORTHO_ERV-1.Zeta.HF.Fc.1	ERV-1.Zeta.HF.Fc.1	erv_lineage	orthology	minimum_age	15	14	16	26952212		high					Orthology-based minimum age calibration for ERV-1.Zeta.HF.Fc.1 (HERV-Fc1)
 ORTHO_ERV-1.Zeta.HF.Xa.1	ERV-1.Zeta.HF.Xa.1	erv_lineage	orthology	minimum_age	42	40	44	10729147		high					Orthology-based minimum age calibration for ERV-1.Zeta.HF.Xa.1 (HERV-XA)
-ORTHO_ERV-1.Zeta.W9P.W	ERV-1.Zeta.W9P.W	erv_lineage	orthology	minimum_age	28	26	30	14757826		high					Orthology-based minimum age calibration for ERV-1.Zeta.W9P.W (HERV-W)
+ORTHO_ERV-1.Zeta.W9P.1	ERV-1.Zeta.W9P.1	erv_lineage	orthology	minimum_age	28	26	30	14757826		high					Orthology-based minimum age calibration for ERV-1.Zeta.W9P.1 (HERV-W)
 ORTHO_ERV-3.Lambda.L.1	ERV-3.Lambda.L.1	erv_lineage	orthology	minimum_age	99	94	101	23938752		high					Orthology-based minimum age calibration for ERV-3.Lambda.L.1 (HERV-L)
