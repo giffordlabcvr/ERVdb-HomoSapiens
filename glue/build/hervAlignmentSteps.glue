@@ -8,6 +8,9 @@
   # Compute LTR-lineage alignments
   run script glue/build/msa/computeHervLineageLtrAlignments.js
 
+  # Filter alignments (remove sequences that did not align)
+  run script glue/build/msa/filterErvLineageAlignmentMembers.js
+
   # Record feature presence in the lineage alignments
   run file glue/build/msa/recordFeaturePresence.glue
 
