@@ -35,6 +35,22 @@ project ervdb
   # Export age calibration data 
   run script glue/export/lineage/exportErvAgeCalibrationsForNavigator.js
 
+
+  # Export locus-level data
+  run script glue/export/locus/exportWebAppTrees.js
+  run script glue/export/locus/exportProviralFeatureCoverage.js
+  run file glue/export/locus/exportLtrLineageAssociations.glue
+  run file glue/export/locus/exportLocusInventory.glue
+  run file glue/export/locus/exportLocusData.glue
+  run file glue/export/locus/exportLocusAlignmentData.glue
+  run file glue/export/locus/exportLocusAliases.glue
+  run script glue/export/locus/exportErvLtrAlignmentSegments.js
+  run script glue/export/locus/exportErvLocusAlignments.js
+  run script glue/export/locus/exportErvLineageAlignmentSegments.js
+
+
+
+
   validate
   
   exit
